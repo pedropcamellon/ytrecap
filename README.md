@@ -1,5 +1,14 @@
 # ytrecap
 
+> **⚠️ Archived — POC only.**
+> This project has been archived. Two fundamental blockers made it unviable:
+> 1. **Playwright scraping is too flaky** — YouTube's DOM changes frequently (new `yt-lockup-view-model` component, dynamic rendering) and the channel/title selectors break silently, returning 0 videos.
+> 2. **Google Takeout requires a manual step** that cannot be automated — you must request the export, wait for Google to prepare it (up to 24 hours), then download a ZIP. There is no API.
+>
+> The architecture, specs, and code are preserved here as a reference.
+
+---
+
 Personal data lives in silos. ytrecap pulls your YouTube watch history — via live browser scrape or Google Takeout — and turns it into clean, structured outputs you can drop into any workspace.
 
 Designed to feed a personal knowledge base (Notion, Obsidian, a plain folder — whatever you use) without locking you into any platform.
